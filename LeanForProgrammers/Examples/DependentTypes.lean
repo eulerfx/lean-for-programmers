@@ -74,7 +74,7 @@ def firstRole? (p : Population) : Option (RoleType p) := (rolesFor p).head?
 
 /-- Assignments accompanied by evidence that their role is `r`. -/
 abbrev AssignmentOf (r : IAM.StaffRole) : Type :=
-  { a : IAM.Assignment // a.role = r }
+  IAM.AssignmentOf r
 
 def dispatchTenant1 : AssignmentOf .dispatcher :=
   ⟨⟨.dispatcher, .direct ⟨1⟩⟩, rfl⟩
