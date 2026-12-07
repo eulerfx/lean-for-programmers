@@ -46,3 +46,7 @@ tactic to see the goal it leaves behind. To see the connection between
 computation and proof, change the group case of `Scope.includesTenant` to always
 return `false`: the resolver still runs, but `mem_resolveStaffRoles_iff` no
 longer goes through.
+
+## License
+
+[Apache-2.0](LICENSE)
