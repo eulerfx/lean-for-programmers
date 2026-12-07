@@ -9,3 +9,6 @@ rev = "v4.36.0"
 
 [[lean_lib]]
 name = "LeanForProgrammers"
+# Plain (non-`module`) files are intentional here: they keep the examples
+# readable. This silences Lake's notice about importing Mathlib from them.
+allowNonModules = true
