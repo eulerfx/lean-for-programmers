@@ -36,3 +36,5 @@ Mathlib (for `deriving Fintype`); everything else uses Lean's standard library.
 To see the connection between computation and proof, change the group case of
 `Scope.includesTenant` to always return `false`: the resolver still runs, but
 `mem_resolveStaffRoles_iff` no longer goes through.
+
+The [TypeScript resolver example](typescript/README.md) includes differential tests against the Lean resolver and the LemmaScript verification results.
