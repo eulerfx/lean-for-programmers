@@ -1,6 +1,6 @@
 # Part I — Saying more with types: IAM
 
-Companion code for **Part I — Saying more with types** of *Lean for programmers*.
+Companion code for [**Part I — Saying more with types**](https://gorodinski.com/blog/2026/12/07/lean-for-programmers-i-saying-more-with-types/) of *Lean for programmers*.
 
 The running example is a model of multi-tenant identity and access management
 (IAM): when may a session perform an action on a resource? We state the rules as
