@@ -9,6 +9,7 @@ examples and models. Each project lives in its own directory under
 | Directory | What it is |
 |---|---|
 | [`LeanForProgrammers/IAM`](LeanForProgrammers/IAM/README.md) | [Part I — Saying more with types](https://gorodinski.com/blog/2026/12/07/lean-for-programmers-i-saying-more-with-types/): a multi-tenant IAM model, a role resolver, and proofs that it matches the rules |
+| [`LeanForProgrammers/CompleteCalm`](LeanForProgrammers/CompleteCalm/README.md) | Formal model of Complete CALM (starting with the basic definitions), developed for teaching Lean and building toward executable distributed-system specs |
 | [`LeanForProgrammers/Examples`](LeanForProgrammers/Examples) | Small standalone examples used in the articles |
 
 ## Building

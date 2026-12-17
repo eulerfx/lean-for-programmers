@@ -98,4 +98,20 @@ theorem composeProofs'
   have hq := pq hp
   exact qr hq
 
+--set_option diagnostics true
+--set_option trace.Meta.synthInstance true
+
+#eval decide ((40 + 2 : Nat) = 42)
+#check (∀ n : Nat, n + 0 = n)
+#eval decide (∀ n, n < 1000 → n + 0 = n)   -- true
+--#eval decide (∀ n : Nat, n + 0 = n)
+
+instance : Decidable (∀ n : Nat, n + 0 = n) := .isTrue (fun _ => Eq.refl _)
+#eval decide (∀ n : Nat, n + 0 = n)        -- true
+
+instance : Decidable (∀ n : Nat, 0 + n = n) := .isTrue Nat.zero_add
+#eval decide (∀ n : Nat, 0 + n = n)   -- true
+
+example : ∀ n : Nat, n + 0 = n := fun _ => rfl
+
 end Propositions
